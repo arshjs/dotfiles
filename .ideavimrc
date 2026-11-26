@@ -39,7 +39,7 @@ set scrolloff=10
 nmap <leader>ps <Action>(ShowProjectStructureSettings)
 
 " [p]roject [v]cs fetch — Checkout or clone a new project from remote Git/VCS
-nmap <leader>pv <Action>(ProjectFromVersionControl)
+nmap <leader>pv <Action>(Vcs.VcsClone)
 
 " [p]roject [r]ecent — Toggle the recent projects popup / dashboard switcher
 nmap <leader>pr <Action>(ManageRecentProjects)
