@@ -60,9 +60,11 @@ nmap <leader>pc <Action>(CloseProject)
 " ====================================================================
 " [f]ind [p]ath — Search for string text inside files (Find in Files)
 nmap <leader>fp <Action>(FindInPath)
+vmap <leader>fp <Action>(FindInPath)
 
 " [f]ind [f]iles — Search file names globally (Go to File)
 nmap <leader>ff <Action>(GotoFile)
+vmap <leader>ff <Action>(GotoFile)
 
 " [f]ind [a]ction — Universal command palette (Search Everywhere)
 nmap <leader>fa <Action>(GotoAction)
