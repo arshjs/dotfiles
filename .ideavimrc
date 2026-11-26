@@ -325,6 +325,47 @@ nmap <leader>dr <Action>(Resume)
 nmap <leader>ds <Action>(Stop)
 
 
+
+" ====================================================================
+" THE 'u' NAMESPACE: UI & View Toggles
+" ====================================================================
+" --- Focus & View Modes ---
+" [u]i [z]en — Toggle Zen Mode (distraction-free + full screen)
+nmap <leader>uz <Action>(ToggleZenMode)
+
+" [u]i [d]istraction-free — Toggle Distraction-Free Mode
+nmap <leader>ud <Action>(ToggleDistractionFreeMode)
+
+" [u]i [p]resentation — Toggle Presentation Mode
+nmap <leader>up <Action>(TogglePresentationMode)
+
+" [u]i [f]ullscreen — Toggle Full-Screen IDE window
+nmap <leader>uf <Action>(ToggleFullScreen)
+
+" --- Editor Visual Elements ---
+" [u]i [g]utter — Toggle editor gutter icons
+nmap <leader>ug <Action>(EditorToggleShowGutterIcons)
+
+" [u]i [l]ine numbers — Toggle line numbers
+nmap <leader>ul <Action>(EditorToggleShowLineNumbers)
+
+" [u]i [w]rap — Toggle soft word wraps
+nmap <leader>uw <Action>(EditorToggleUseSoftWraps)
+
+" [u]i [i]ndent — Toggle vertical indent guide lines
+nmap <leader>ui <Action>(EditorToggleShowIndentLines)
+
+" [u]i [s]paces — Toggle visible whitespace characters
+nmap <leader>us <Action>(EditorToggleShowWhitespaces)
+
+" [u]i [b]readcrumbs — Toggle code structure breadcrumbs
+nmap <leader>ub <Action>(EditorToggleShowBreadcrumbs)
+
+" [u]i [h]ints — Toggle inline Code Vision hints
+nmap <leader>uh <Action>(CodeVisionToggleAction)
+
+
+
 " ====================================================================
 " Code Navigation
 " ====================================================================
